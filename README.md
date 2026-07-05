@@ -32,7 +32,6 @@ The Student Management System is a console-based application developed in C++. I
 Student_Management_System/
 │── README.md
 │── main.cpp
-│── students.txt
 
 ## How to Run
 
